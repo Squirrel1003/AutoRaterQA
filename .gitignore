@@ -1,0 +1,30 @@
+.DS_Store
+.env
+.venv/
+sft/.venv/
+
+.vscode/
+.local/
+
+__pycache__/
+*.pyc
+*.out
+*.bak_for_eval_runs
+
+# Generated logs and model artifacts from SFT runs.
+sft/logs/
+sft/outputs/
+sft/unsloth_compiled_cache/
+unsloth_compiled_cache/
+*unsloth*
+*Unsloth*
+
+# Generated evaluation/training outputs.
+sft/tmp_*.csv
+sft/qwen_finetuned_*.csv
+sft/qwen_finetuned_*.json
+
+# Generated datasets and exports.
+*.csv
+*.json
+*.jsonl
